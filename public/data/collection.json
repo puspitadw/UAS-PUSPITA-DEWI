@@ -1,0 +1,938 @@
+[
+    {
+        "id": 1,
+        "nama": "1st Mini Album THE SECOND STEP CHAPTER ONE KiT ALBUM",
+        "kategori": "Album",
+        "tipe": "Chapter One",
+        "harga": 320000,
+        "imgUrl": "/foto/album/chapter_one/1st Mini Album THE SECOND STEP CHAPTER ONE KiT ALBUM.png",
+        "deskripsi": "KiT Album edisi Chapter One dengan fitur eksklusif audio digital dan photocard."
+    },
+    {
+        "id": 2,
+        "nama": "1st Mini Album THE SECOND STEP CHAPTER ONE (Random)",
+        "kategori": "Album",
+        "tipe": "Chapter One",
+        "harga": 280000,
+        "imgUrl": "/foto/album/chapter_one/1st Mini Album THE SECOND STEP  CHAPTER ONE (Random).png",
+        "deskripsi": "Album fisik edisi acak (Random ver.) berisi photobook, CD, dan random photocard."
+    },
+    {
+        "id": 3,
+        "nama": "1st Mini Album THE SECOND STEP CHAPTER ONE (Set)",
+        "kategori": "Album",
+        "tipe": "Chapter One",
+        "harga": 540000,
+        "imgUrl": "/foto/album/chapter_one/1st Mini Album THE SECOND STEP CHAPTER ONE (Set).png",
+        "deskripsi": "Set lengkap berisi semua versi Chapter One beserta photocard eksklusif."
+    },
+    {
+        "id": 4,
+        "nama": "2nd MINI ALBUM [THE SECOND STEP CHAPTER TWO] PHOTOBOOK ver. (LIGHT GREEN ver.)",
+        "kategori": "Album",
+        "tipe": "Chapter Two",
+        "harga": 340000,
+        "imgUrl": "/foto/album/chapter_two/2nd MINI ALBUM [THE SECOND STEP  CHAPTER TWO] PHOTOBOOK ver. (LIGHT GREEN ver.).png",
+        "deskripsi": "Photobook ver. LIGHT GREEN dengan CD, poster lipat, dan random photocard."
+    },
+    {
+        "id": 5,
+        "nama": "2nd MINI ALBUM [THE SECOND STEP CHAPTER TWO] PHOTOBOOK ver. (DEEP BLUE ver.)",
+        "kategori": "Album",
+        "tipe": "Chapter Two",
+        "harga": 340000,
+        "imgUrl": "/foto/album/chapter_two/2nd MINI ALBUM [THE SECOND STEP  CHAPTER TWO] PHOTOBOOK ver. (DEEP BLUE ver.).png",
+        "deskripsi": "Photobook ver. DEEP BLUE berisi CD, photobook, dan photocard random."
+    },
+    {
+        "id": 6,
+        "nama": "2nd MINI ALBUM [THE SECOND STEP CHAPTER TWO] PHOTOBOOK ver. (SET)",
+        "kategori": "Album",
+        "tipe": "Chapter Two",
+        "harga": 660000,
+        "imgUrl": "/foto/album/chapter_two/2nd MINI ALBUM [THE SECOND STEP  CHAPTER TWO] PHOTOBOOK ver. (SET).png",
+        "deskripsi": "Set lengkap photobook Chapter Two (LIGHT GREEN & DEEP BLUE) dengan bonus item."
+    },
+    {
+        "id": 7,
+        "nama": "2nd MINI ALBUM [THE SECOND STEP CHAPTER TWO] YG TAG ALBUM (RANDOM ver.)",
+        "kategori": "Album",
+        "tipe": "Chapter Two",
+        "harga": 250000,
+        "imgUrl": "/foto/album/chapter_two/2nd MINI ALBUM [THE SECOND STEP  CHAPTER TWO] YG TAG ALBUM (RANDOM ver.).png",
+        "deskripsi": "YG Tag Album edisi acak dengan QR card untuk akses digital konten."
+    },
+    {
+        "id": 8,
+        "nama": "2nd MINI ALBUM [THE SECOND STEP CHAPTER TWO] DIGIPACK ver. (Options)",
+        "kategori": "Album",
+        "tipe": "Chapter Two",
+        "harga": 190000,
+        "imgUrl": "/foto/album/chapter_two/2nd MINI ALBUM [THE SECOND STEP  CHAPTER TWO] DIGIPACK ver. (Options).png",
+        "deskripsi": "Digipack ver. berisi CD, mini photobook, dan photocard acak."
+    },
+    {
+        "id": 9,
+        "nama": "2nd MINI ALBUM [THE SECOND STEP CHAPTER TWO] DIGIPACK ver. (SET)",
+        "kategori": "Album",
+        "tipe": "Chapter Two",
+        "harga": 380000,
+        "imgUrl": "/foto/album/chapter_two/2nd MINI ALBUM [THE SECOND STEP  CHAPTER TWO] DIGIPACK ver. (SET).png",
+        "deskripsi": "Set lengkap semua versi Digipack Chapter Two dengan bonus photocard full set."
+    },
+    {
+        "id": 10,
+        "nama": "JAPAN 1st SINGLE [Here I Stand] (CD + Blu-ray)",
+        "kategori": "Album",
+        "tipe": "Japan 1st Single",
+        "harga": 450000,
+        "imgUrl": "/foto/album/japan1st/JAPAN 1st SINGLE [Here I Stand] (CD + Blu-ray + 스마프라 뮤직&무비).png",
+        "deskripsi": "Single Jepang berisi CD, Blu-ray spesial, dan konten digital eksklusif."
+    },
+    {
+        "id": 11,
+        "nama": "JAPAN 1st SINGLE [Here I Stand] (CD + DVD)",
+        "kategori": "Album",
+        "tipe": "Japan 1st Single",
+        "harga": 420000,
+        "imgUrl": "/foto/album/japan1st/JAPAN 1st SINGLE [Here I Stand] (CD + DVD + 스마프라 무비&뮤직).png",
+        "deskripsi": "Edisi Jepang dengan CD, DVD spesial, dan photocard eksklusif."
+    },
+    {
+        "id": 12,
+        "nama": "2ND FULL ALBUM [REBOOT] KiT ALBUM",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 330000,
+        "imgUrl": "/foto/album/reboot/2ND FULL ALBUM [REBOOT] KiT ALBUM.png",
+        "deskripsi": "KiT Album versi Reboot dengan audio digital eksklusif dan photocard random."
+    },
+    {
+        "id": 13,
+        "nama": "2ND FULL ALBUM [REBOOT] DIGIPACK ver. (Random)",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 190000,
+        "imgUrl": "/foto/album/reboot/2ND FULL ALBUM [REBOOT] DIGIPACK ver. (Random).png",
+        "deskripsi": "Digipack versi acak dengan CD, mini photobook, dan photocard random."
+    },
+    {
+        "id": 14,
+        "nama": "2ND FULL ALBUM [REBOOT] DIGIPACK ver. (Set)",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 380000,
+        "imgUrl": "/foto/albbum/reboot/2nd.jpg",
+        "deskripsi": "Set lengkap semua versi Digipack Reboot dengan bonus photocard full set."
+    },
+    {
+        "id": 15,
+        "nama": "2ND FULL ALBUM [REBOOT] YG TAG ALBUM (Random)",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 250000,
+        "imgUrl": "/foto/album/reboot/2ND FULL ALBUM [REBOOT] YG TAG ALBUM (Random).png",
+        "deskripsi": "YG Tag Album versi acak dengan QR card untuk konten digital dan photocard."
+    },
+    {
+        "id": 16,
+        "nama": "2ND FULL ALBUM [REBOOT] PHOTOBOOK VER. (Random)",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 340000,
+        "imgUrl": "/foto/album/reboot/2ND FULL ALBUM [REBOOT] PHOTOBOOK VER. (Random).png",
+        "deskripsi": "Photobook versi acak dengan CD, photobook, poster lipat, dan photocard."
+    },
+    {
+        "id": 17,
+        "nama": "2ND FULL ALBUM [REBOOT] PHOTOBOOK VER. (Set)",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 670000,
+        "imgUrl": "/foto/album/reboot/2ND FULL ALBUM [REBOOT] PHOTOBOOK VER. (Set).png",
+        "deskripsi": "Set lengkap photobook Reboot (semua versi) dengan bonus item eksklusif."
+    },
+    {
+        "id": 18,
+        "nama": "2ND FULL ALBUM [REBOOT] YG TAG ALBUM (Set)",
+        "kategori": "Album",
+        "tipe": "Reboot",
+        "harga": 480000,
+        "imgUrl": "/foto/album/reboot/2ND FULL ALBUM [REBOOT] YG TAG ALBUM (Set).png",
+        "deskripsi": "Set YG Tag Album Reboot berisi semua versi dengan photocard full set."
+    },
+    {
+        "id": 19,
+        "nama": "SPECIAL MINI ALBUM [PLEASURE] [YELLOW & GREEN VER.] Option",
+        "kategori": "Album",
+        "tipe": "Pleasure",
+        "harga": 340000,
+        "imgUrl": "/foto/album/pleasure/SPECIAL MINI ALBUM [PLEASURE] [YELLOW & GREEN VER.] Option.png",
+        "deskripsi": "Album special mini PLEASURE ver. Yellow & Green dengan CD dan photocard random."
+    },
+    {
+        "id": 20,
+        "nama": "SPECIAL MINI ALBUM [PLEASURE] [YELLOW & GREEN VER.] Set",
+        "kategori": "Album",
+        "tipe": "Pleasure",
+        "harga": 660000,
+        "imgUrl": "/foto/album/pleasure/SPECIAL MINI ALBUM [PLEASURE] [YELLOW & GREEN VER.] Set.png",
+        "deskripsi": "Set Yellow & Green ver. lengkap dengan photocard dan bonus eksklusif."
+    },
+    {
+        "id": 21,
+        "nama": "SPECIAL MINI ALBUM [PLEASURE] [BLUE VER.] Option",
+        "kategori": "Album",
+        "tipe": "Pleasure",
+        "harga": 340000,
+        "imgUrl": "/foto/album/pleasure/SPECIAL MINI ALBUM [PLEASURE] [BLUE VER.] Option.png",
+        "deskripsi": "Album special mini PLEASURE Blue ver. dengan CD, photobook, dan photocard."
+    },
+    {
+        "id": 22,
+        "nama": "SPECIAL MINI ALBUM [PLEASURE] [BLUE VER.] Set",
+        "kategori": "Album",
+        "tipe": "Pleasure",
+        "harga": 660000,
+        "imgUrl": "/foto/album/pleasure/SPECIAL MINI ALBUM [PLEASURE] [BLUE VER.] Set.png",
+        "deskripsi": "Set lengkap Blue ver. dengan photocard eksklusif dan bonus poster."
+    },
+    {
+        "id": 23,
+        "nama": "TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Option)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 340000,
+        "imgUrl": "/foto/album/love_pulse/TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Option).png",
+        "deskripsi": "Sporty ver. berisi CD, photobook konsep sporty, dan photocard random."
+    },
+    {
+        "id": 24,
+        "nama": "TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Set)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 650000,
+        "imgUrl": "/foto/album/love_pulse/TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Set).png",
+        "deskripsi": "Set lengkap Sporty ver. semua varian dengan photocard full set."
+    },
+    {
+        "id": 25,
+        "nama": "TREASURE 3rd MINI ALBUM [LOVE PULSE] METAL & STREET & ROCKCHIC VER. (Set)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 970000,
+        "imgUrl": "/foto/album/love_pulse/TREASURE 3rd MINI ALBUM [LOVE PULSE] METAL & STREET & ROCKCHIC VER. (Set).png",
+        "deskripsi": "Set lengkap varian METAL, STREET, dan ROCKCHIC dengan photocard spesial."
+    },
+    {
+        "id": 26,
+        "nama": "TREASURE 3rd MINI ALBUM [LOVE PULSE] TEUME VER.",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 170000,
+        "imgUrl": "/foto/album/love_pulse/TREASURE 3rd MINI ALBUM [LOVE PULSE] TEUME VER.png",
+        "deskripsi": "Teume ver. adalah versi ekonomis dengan CD dan photocard eksklusif."
+    },
+    {
+        "id": 27,
+        "nama": "[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] METAL & STREET & ROCKCHIC VER. (Option)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 340000,
+        "imgUrl": "/foto/album/love_pulse/[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] METAL & STREET & ROCKCHIC VER. (Option).png",
+        "deskripsi": "Varian spesial konser TIMA LIVE dengan photobook dan photocard eksklusif."
+    },
+    {
+        "id": 28,
+        "nama": "[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] METAL & STREET & ROCKCHIC VER. (Set)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 970000,
+        "imgUrl": "/foto/album/love_pulse/[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] METAL & STREET & ROCKCHIC VER. (Set).png",
+        "deskripsi": "Set lengkap varian konser TIMA LIVE dengan photocard eksklusif."
+    },
+    {
+        "id": 29,
+        "nama": "[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Option)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 340000,
+        "imgUrl": "/foto/album/love_pulse/[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Option).png",
+        "deskripsi": "Varian Sporty spesial TIMA LIVE dengan photocard limited edition."
+    },
+    {
+        "id": 30,
+        "nama": "[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Set)",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 650000,
+        "imgUrl": "/foto/album/love_pulse/[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] SPORTY VER. (Set).png",
+        "deskripsi": "Set lengkap Sporty ver. spesial konser dengan bonus eksklusif."
+    },
+    {
+        "id": 31,
+        "nama": "[2025 TIMA LIVE] TREASURE 3rd MINI ALBUM [LOVE PULSE] TEUME VER.",
+        "kategori": "Album",
+        "tipe": "Love Pulse",
+        "harga": 170000,
+        "imgUrl": "/foto/album/love_pulse/tima.jpeg",
+        "deskripsi": "Edisi TIMA LIVE Teume ver. dengan CD dan photocard eksklusif event."
+    },
+    {
+        "id": 101,
+        "nama": "[FUNNYTREASURES2] TREASURE TIN CASE STICKER PACK",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 95000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE TIN CASE STICKER PACK.png",
+        "deskripsi": "Paket stiker eksklusif dalam tin case premium untuk koleksi."
+    },
+    {
+        "id": 102,
+        "nama": "[FUNNYTREASURES2] TREASURE MINI POUCH EPOXY STICKER PACK",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 120000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE MINI POUCH EPOXY STICKER PACK.png",
+        "deskripsi": "Mini pouch lucu dilengkapi dengan epoxy sticker pack TREASURE."
+    },
+    {
+        "id": 103,
+        "nama": "[FUNNYTREASURES2] TREASURE RANDOM SEAL STICKER PACK",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 85000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE RANDOM SEAL STICKER PACK.png",
+        "deskripsi": "Stiker seal acak dengan desain karakter TREASURE yang menggemaskan."
+    },
+    {
+        "id": 104,
+        "nama": "[FUNNYTREASURES2] TREASURE PHOTO CARD HOLDER",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 130000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE PHOTO CARD HOLDER.png",
+        "deskripsi": "Holder untuk menyimpan photocard koleksi dengan desain spesial TREASURE."
+    },
+    {
+        "id": 105,
+        "nama": "[FUNNYTREASURES2] TREASURE RANDOM ACRYLIC KEYRING",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 95000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE RANDOM ACRYLIC KEYRING.png",
+        "deskripsi": "Keyring akrilik acak dengan desain karakter member TREASURE."
+    },
+    {
+        "id": 106,
+        "nama": "[FUNNYTREASURES2] TREASURE CLEAR POUCH_BLUE",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 140000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE CLEAR POUCH_BLUE.png",
+        "deskripsi": "Pouch transparan warna biru untuk menyimpan aksesoris dan photocard."
+    },
+    {
+        "id": 107,
+        "nama": "[FUNNYTREASURES2] TREASURE CLEAR POUCH_BEIGE",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 140000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE CLEAR POUCH_BEIGE.png",
+        "deskripsi": "Pouch transparan warna beige dengan desain TREASURE."
+    },
+    {
+        "id": 108,
+        "nama": "[FUNNYTREASURES2] TREASURE PLUSH BADGE & CLIP",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 115000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE PLUSH BADGE & CLIP.png",
+        "deskripsi": "Badge plush lucu dengan clip untuk tas atau pakaian."
+    },
+    {
+        "id": 109,
+        "nama": "[FUNNYTREASURES2] TREASURE PHOTO CARD BINDER",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 210000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE PHOTO CARD BINDER.png",
+        "deskripsi": "Binder untuk menyimpan photocard koleksi dengan desain eksklusif."
+    },
+    {
+        "id": 110,
+        "nama": "[FUNNYTREASURE] TREASURE 2WAY PVC WINDOW BAG",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 280000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE 2WAY PVC WINDOW BAG.png",
+        "deskripsi": "Tas PVC transparan 2-way untuk memamerkan koleksi photocard."
+    },
+    {
+        "id": 111,
+        "nama": "[FUNNYTREASURE] TREASURE MINI PVC WINDOW POUCH",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 140000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE MINI PVC WINDOW POUCH.png",
+        "deskripsi": "Mini pouch PVC dengan jendela transparan untuk photocard."
+    },
+    {
+        "id": 112,
+        "nama": "[FUNNYTREASURE] TREASURE CAN BADGE & PVC COVER SET",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 90000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE CAN BADGE & PVC COVER SET.png",
+        "deskripsi": "Set badge kaleng dengan cover PVC yang melindungi desain."
+    },
+    {
+        "id": 113,
+        "nama": "[FUNNYTREASURE] TREASURE MINI ACRYLIC FAN KEYRING",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 95000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE MINI ACRYLIC FAN KEYRING.png",
+        "deskripsi": "Keyring mini berbentuk kipas akrilik dengan desain TREASURE."
+    },
+    {
+        "id": 114,
+        "nama": "[FUNNYTREASURE] TREASURE RANDOM ACRYLIC KEYRING",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 95000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE RANDOM ACRYLIC KEYRING.png",
+        "deskripsi": "Keyring akrilik random dengan karakter lucu member TREASURE."
+    },
+    {
+        "id": 115,
+        "nama": "[FUNNYTREASURE] TREASURE CLEAR STICKER SET",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 85000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE CLEAR STICKER SET.png",
+        "deskripsi": "Set stiker bening dengan desain karakter lucu TREASURE."
+    },
+    {
+        "id": 116,
+        "nama": "[FUNNYTREASURE] TREASURE ACRYLIC BALL POINT PEN",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 70000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE ACRYLIC BALL POINT PEN.png",
+        "deskripsi": "Pulpen akrilik dengan gantungan karakter TREASURE."
+    },
+    {
+        "id": 117,
+        "nama": "[FUNNYTREASURE] TREASURE WIDE MASKING TAPE SET",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 65000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE WIDE MASKING TAPE SET.png",
+        "deskripsi": "Set washi tape lebar dengan desain khusus TREASURE."
+    },
+    {
+        "id": 118,
+        "nama": "[FUNNYTREASURE] TREASURE MAGNET PHOTO FRAME",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 80000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE MAGNET PHOTO FRAME.png",
+        "deskripsi": "Frame magnet untuk memajang foto atau photocard TREASURE."
+    },
+    {
+        "id": 119,
+        "nama": "[FUNNYTREASURE] TREASURE GRIP HOLDER",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 75000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURE] TREASURE GRIP HOLDER.png",
+        "deskripsi": "Grip holder HP dengan desain TREASURE untuk kenyamanan genggam."
+    },
+    {
+        "id": 120,
+        "nama": "[FUNNYTREASURES2] TREASURE PHOTOCARD GARLAND",
+        "kategori": "Merch",
+        "tipe": "Funny Treasure",
+        "harga": 90000,
+        "imgUrl": "/foto/merch/funny/[FUNNYTREASURES2] TREASURE PHOTOCARD GARLAND.png",
+        "deskripsi": "Garland cantik untuk memajang photocard koleksi."
+    },
+    {
+        "id": 121,
+        "nama": "[TREASURE] LIGHT STICK KEYRING",
+        "kategori": "Merch",
+        "tipe": "Official Merch",
+        "harga": 180000,
+        "imgUrl": "/foto/merch/officiall/[TREASURE] LIGHT STICK KEYRING.jpeg",
+        "deskripsi": "Mini light stick keyring dengan desain resmi TREASURE."
+    },
+    {
+        "id": 122,
+        "nama": "Treasure Official Light Stick",
+        "kategori": "Merch",
+        "tipe": "Official Merch",
+        "harga": 650000,
+        "imgUrl": "/foto/merch/officiall/Treasure Official Light Stick.png",
+        "deskripsi": "Light stick resmi TREASURE dengan fitur Bluetooth dan mode sinkronisasi konser."
+    },
+    {
+        "id": 123,
+        "nama": "[ANNIVERSARY] TREASURE HOODIE",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 550000,
+        "imgUrl": "/foto/merch/anniv/[ANNIVERSARY] TREASURE HOODIE.png",
+        "deskripsi": "Hoodie edisi Anniversary dengan desain logo TREASURE premium."
+    },
+    {
+        "id": 124,
+        "nama": "[TP4U] TREASURE TOGETHER KIT",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 320000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE TOGETHER KIT.png",
+        "deskripsi": "Kit spesial berisi photocard set, stiker, dan booklet eksklusif."
+    },
+    {
+        "id": 125,
+        "nama": "[ANNIVERSARY] TREASURE ANNIVERSARY DECO KIT",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 280000,
+        "imgUrl": "/foto/merch/anniv/[ANNIVERSARY] TREASURE ANNIVERSARY DECO KIT.png",
+        "deskripsi": "Set dekorasi edisi anniversary termasuk stiker, kartu, dan poster mini."
+    },
+    {
+        "id": 126,
+        "nama": "TREASURE FIRST ANNIVERSARY MAGAZINE",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 200000,
+        "imgUrl": "/foto/merch/anniv/TREASURE FIRST ANNIVERSARY MAGAZINE.jpg",
+        "deskripsi": "Majalah edisi khusus ulang tahun pertama dengan konten eksklusif TREASURE."
+    },
+    {
+        "id": 127,
+        "nama": "[ANNIVERSARY] TREASURE 2023 DEBUT ANNIVERSARY CEREAL DECO KIT",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 300000,
+        "imgUrl": "/foto/merch/anniv/[ANNIVERSARY] TREASURE 2023 DEBUT ANNIVERSARY CEREAL DECO KIT.png",
+        "deskripsi": "Kit dekorasi edisi debut anniversary dengan konsep unik bertema sereal."
+    },
+    {
+        "id": 128,
+        "nama": "[3RDMAGAZINE] TREASURE TRADING PHOTO CARD",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 150000,
+        "imgUrl": "/foto/merch/anniv/[3RDMAGAZINE] TREASURE TRADING PHOTO CARD.png",
+        "deskripsi": "Set photocard edisi trading khusus untuk penggemar koleksi."
+    },
+    {
+        "id": 129,
+        "nama": "[3RDMAGAZINE] TREASURE ACRYLIC PHOTO CARD HOLDER",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 130000,
+        "imgUrl": "/foto/merch/anniv/[3RDMAGAZINE] TREASURE ACRYLIC PHOTO CARD HOLDER.png",
+        "deskripsi": "Acrylic holder untuk menyimpan photocard favorit dengan desain TREASURE."
+    },
+    {
+        "id": 130,
+        "nama": "[3RDMAGAZINE] TREASURE PHOTO CARD BINDER",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 220000,
+        "imgUrl": "/foto/merch/anniv/[3RDMAGAZINE] TREASURE PHOTO CARD BINDER.png",
+        "deskripsi": "Binder premium untuk mengoleksi photocard edisi TREASURE."
+    },
+    {
+        "id": 131,
+        "nama": "[3RDMAGAZINE] TREASURE CARD SKIN",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 90000,
+        "imgUrl": "/foto/merch/anniv/[3RDMAGAZINE] TREASURE CARD SKIN.png",
+        "deskripsi": "Skin pelindung kartu dengan desain eksklusif TREASURE."
+    },
+    {
+        "id": 132,
+        "nama": "[3RDMAGAZINE] TREASURE CIRCLE PHOTO CARD KEYRING",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 120000,
+        "imgUrl": "/foto/merch/anniv/[3RDMAGAZINE] TREASURE CIRCLE PHOTO CARD KEYRING.png",
+        "deskripsi": "Gantungan kunci dengan photocard berbentuk lingkaran edisi TREASURE."
+    },
+    {
+        "id": 133,
+        "nama": "[3RDMAGAZINE] TREASURE 4CUT PHOTO PVC KEYRING",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 120000,
+        "imgUrl": "/foto/merch/anniv/[3RDMAGAZINE] TREASURE 4CUT PHOTO PVC KEYRING.png",
+        "deskripsi": "Keyring PVC dengan desain foto 4 potong unik TREASURE."
+    },
+    {
+        "id": 134,
+        "nama": "[TP4U] TREASURE TRADING PHOTOCARD BULK PACK",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 280000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE TRADING PHOTOCARD BULK PACK.png",
+        "deskripsi": "Paket photocard trading dalam jumlah besar untuk kolektor."
+    },
+    {
+        "id": 135,
+        "nama": "[TP4U] TREASURE OXFORD SHIRT",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 480000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE OXFORD SHIRT.png",
+        "deskripsi": "Kemeja Oxford edisi TREASURE dengan kualitas premium."
+    },
+    {
+        "id": 136,
+        "nama": "[TP4U] TREASURE WINE GLASS SET",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 350000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE WINE GLASS SET.png",
+        "deskripsi": "Set gelas anggur eksklusif dengan logo TREASURE."
+    },
+    {
+        "id": 137,
+        "nama": "[TP4U] TREASURE ACRYLIC STAND",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 180000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE ACRYLIC STAND.png",
+        "deskripsi": "Acrylic stand dengan ilustrasi eksklusif member TREASURE."
+    },
+    {
+        "id": 138,
+        "nama": "[TP4U] TREASURE SIGNATURE WINE KEYRING",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 120000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE SIGNATURE WINE KEYRING.png",
+        "deskripsi": "Keyring elegan bertema wine dengan signature TREASURE."
+    },
+    {
+        "id": 139,
+        "nama": "[TP4U] TREASURE INVITATION + INSTANT PHOTO SET",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 190000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE INVITATION + INSTANT PHOTO SET.png",
+        "deskripsi": "Set undangan spesial dan foto instan bertema TREASURE."
+    },
+    {
+        "id": 140,
+        "nama": "[TP4U] TREASURE TRADING PHOTOCARD",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 150000,
+        "imgUrl": "/foto/merch/anniv/[TP4U] TREASURE TRADING PHOTOCARD.png",
+        "deskripsi": "Photocard trading eksklusif untuk penggemar koleksi."
+    },
+    {
+        "id": 141,
+        "nama": "[GIFTFORYOU] TREASURE 5TH ANNIVERSARY KIT",
+        "kategori": "Merch",
+        "tipe": "Anniversary",
+        "harga": 450000,
+        "imgUrl": "/foto/merch/anniv/[GIFTFORYOU] TREASURE 5TH ANNIVERSARY KIT.png",
+        "deskripsi": "Kit edisi ulang tahun ke-5 berisi photobook, stiker, dan photocard set."
+    },
+    {
+        "id": 201,
+        "nama": "[REBOOTFINAL] TREASURE SPECIAL EDITION PHOTO T-SHIRT",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 450000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE SPECIAL EDITION PHOTO T-SHIRT.png",
+        "deskripsi": "Kaos edisi spesial dengan foto eksklusif TREASURE untuk final REBOOT TOUR."
+    },
+    {
+        "id": 202,
+        "nama": "[REBOOTFINAL] TREASURE BALLCAP KEYRING",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 120000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE BALLCAP KEYRING.png",
+        "deskripsi": "Gantungan kunci berbentuk topi mini REBOOT TOUR."
+    },
+    {
+        "id": 203,
+        "nama": "[REBOOTFINAL] TREASURE T-SHIRT",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 400000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE T-SHIRT.png",
+        "deskripsi": "Kaos resmi REBOOT TOUR dengan desain eksklusif."
+    },
+    {
+        "id": 204,
+        "nama": "[REBOOTFINAL] TREASURE MINI IMAGE PICKET",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 80000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE MINI IMAGE PICKET.png",
+        "deskripsi": "Mini picket berisi foto member TREASURE untuk koleksi."
+    },
+    {
+        "id": 205,
+        "nama": "[REBOOTFINAL] TREASURE LIGHTSTICK STRAP",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 70000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE LIGHTSTICK STRAP.png",
+        "deskripsi": "Strap resmi untuk light stick TREASURE."
+    },
+    {
+        "id": 206,
+        "nama": "[REBOOTFINAL] TREASURE PHOTOCARD COLLECT BOOK",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 180000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE PHOTOCARD COLLECT BOOK.png",
+        "deskripsi": "Buku koleksi untuk menyimpan photocard TREASURE."
+    },
+    {
+        "id": 207,
+        "nama": "[REBOOTFINAL] TREASURE MIRROR PHOTO KEYRING",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 100000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE MIRROR PHOTO KEYRING.png",
+        "deskripsi": "Gantungan kunci dengan cermin dan foto member TREASURE."
+    },
+    {
+        "id": 208,
+        "nama": "[REBOOTFINAL] TREASURE TRADING PHOTOCARD BULK PACK",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 250000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE TRADING PHOTOCARD BULK PACK.png",
+        "deskripsi": "Paket photocard TREASURE dalam jumlah banyak."
+    },
+    {
+        "id": 209,
+        "nama": "[REBOOTFINAL] TREASURE TRADING PHOTOCARD",
+        "kategori": "Tour Merch",
+        "tipe": "Reboot Tour",
+        "harga": 40000,
+        "imgUrl": "/foto/tour_merch/reboot_tour/[REBOOTFINAL] TREASURE TRADING PHOTOCARD.png",
+        "deskripsi": "Photocard official REBOOT TOUR (random member)."
+    },
+    {
+        "id": 210,
+        "nama": "[HELLOTOUR] TREASURE TOUR TRAVEL KIT",
+        "kategori": "Tour Merch",
+        "tipe": "Hello Tour",
+        "harga": 280000,
+        "imgUrl": "/foto/tour_merch/hello_tour/[HELLOTOUR] TREASURE TOUR TRAVEL KIT.png",
+        "deskripsi": "Travel kit eksklusif untuk penggemar TREASURE selama tur."
+    },
+    {
+        "id": 211,
+        "nama": "[HELLOTOUR] TREASURE TOUR SLIPPERS",
+        "kategori": "Tour Merch",
+        "tipe": "Hello Tour",
+        "harga": 150000,
+        "imgUrl": "/foto/tour_merch/hello_tour/[HELLOTOUR] TREASURE TOUR SLIPPERS.png",
+        "deskripsi": "Sandal eksklusif TREASURE untuk tur HELLO."
+    },
+    {
+        "id": 212,
+        "nama": "[HELLOTOUR] TREASURE TOUR BALL CAP",
+        "kategori": "Tour Merch",
+        "tipe": "Hello Tour",
+        "harga": 180000,
+        "imgUrl": "/foto/tour_merch/hello_tour/[HELLOTOUR] TREASURE TOUR BALL CAP.png",
+        "deskripsi": "Topi resmi HELLO TOUR dengan desain TREASURE."
+    },
+    {
+        "id": 213,
+        "nama": "[HELLOTOUR] TREASURE TOUR FOLDING BAG",
+        "kategori": "Tour Merch",
+        "tipe": "Hello Tour",
+        "harga": 200000,
+        "imgUrl": "/foto/tour_merch/hello_tour/[HELLOTOUR] TREASURE TOUR FOLDING BAG.png",
+        "deskripsi": "Tas lipat praktis untuk penggemar TREASURE."
+    },
+    {
+        "id": 214,
+        "nama": "[HELLOTOUR] TREASURE SUMMER BLANKET",
+        "kategori": "Tour Merch",
+        "tipe": "Hello Tour",
+        "harga": 170000,
+        "imgUrl": "/foto/tour_merch/hello_tour/[HELLOTOUR] TREASURE SUMMER BLANKET.png",
+        "deskripsi": "Selimut ringan bertema musim panas TREASURE."
+    },
+    {
+        "id": 215,
+        "nama": "[HELLOTOUR] TREASURE ACRYLIC PHOTO CARD HOLDER",
+        "kategori": "Tour Merch",
+        "tipe": "Hello Tour",
+        "harga": 90000,
+        "imgUrl": "/foto/tour_merch/hello_tour/[HELLOTOUR] TREASURE ACRYLIC PHOTO CARD HOLDER.png",
+        "deskripsi": "Holder akrilik untuk photocard TREASURE."
+    },
+    {
+        "id": 216,
+        "nama": "[SPECIALMOMENT] TREASURE LONGSLEEVE UNIFORM",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 420000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE LONGSLEEVE UNIFORM.png",
+        "deskripsi": "Kaos lengan panjang edisi Special Moment."
+    },
+    {
+        "id": 217,
+        "nama": "[SPECIALMOMENT] TREASURE STRIPE T-SHIRT",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 390000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE STRIPE T-SHIRT.png",
+        "deskripsi": "Kaos garis-garis stylish dari seri Special Moment."
+    },
+    {
+        "id": 218,
+        "nama": "[SPECIALMOMENT] TREASURE GRAPHIC T-SHIRT_BLACK",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 380000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE GRAPHIC T-SHIRT_BLACK.png",
+        "deskripsi": "Kaos grafis warna hitam dengan desain TREASURE."
+    },
+    {
+        "id": 219,
+        "nama": "[SPECIALMOMENT] TREASURE GRAPHIC T-SHIRT_NAVY",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 380000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE GRAPHIC T-SHIRT_NAVY.png",
+        "deskripsi": "Kaos grafis warna navy dengan desain TREASURE."
+    },
+    {
+        "id": 220,
+        "nama": "[SPECIALMOMENT] TREASURE GRAPHIC T-SHIRT_WHITE",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 450000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE GRAPHIC T-SHIRT_WHITE.png",
+        "deskripsi": "Kaos graphic eksklusif warna putih dengan desain TREASURE Special Moment. Material berkualitas tinggi, nyaman dipakai sehari-hari."
+    },
+    {
+        "id": 221,
+        "nama": "[SPECIALMOMENT] TREASURE DUFFLE BAG",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 680000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE DUFFLE BAG.png",
+        "deskripsi": "Duffle bag berkapasitas besar dengan desain elegan TREASURE. Cocok untuk perjalanan, gym, atau penyimpanan merchandise favoritmu."
+    },
+    {
+        "id": 222,
+        "nama": "[SPECIALMOMENT] TREASURE MINI BACKPACK",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 590000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE MINI BACKPACK.png",
+        "deskripsi": "Mini backpack stylish TREASURE untuk tampilan kasual. Ringan, praktis, dan tetap trendy untuk daily outfit."
+    },
+    {
+        "id": 223,
+        "nama": "[SPECIALMOMENT] TREASURE CAMP CAP",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 320000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE CAMP CAP.png",
+        "deskripsi": "Topi camp eksklusif dengan desain minimalis TREASURE. Adjustable strap untuk kenyamanan maksimal."
+    },
+    {
+        "id": 224,
+        "nama": "[SPECIALMOMENT] TREASURE NECK CUSHION",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 300000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE NECK CUSHION.png",
+        "deskripsi": "Bantal leher ergonomis TREASURE untuk perjalanan jauh. Memberikan kenyamanan ekstra saat perjalanan."
+    },
+    {
+        "id": 225,
+        "nama": "[SPECIALMOMENT] TREASURE SYMBOL MIRROR KEYRING",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 180000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE SYMBOL MIRROR KEYRING.png",
+        "deskripsi": "Gantungan kunci dengan cermin mini berbentuk simbol TREASURE. Praktis dan stylish untuk aksesori tas."
+    },
+    {
+        "id": 226,
+        "nama": "[SPECIALMOMENT] TREASURE HAIR PIN SET",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 150000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE HAIR PIN SET.png",
+        "deskripsi": "Set jepit rambut eksklusif TREASURE. Tambahkan sentuhan cute pada gaya rambutmu!"
+    },
+    {
+        "id": 227,
+        "nama": "[SPECIALMOMENT] TREASURE TIME CAPSULE + LOCK + KEY SET",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 480000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE TIME CAPSULE + LOCK + KEY SET.png",
+        "deskripsi": "Set kapsul waktu lengkap dengan gembok dan kunci. Simpan kenangan berhargamu bersama TREASURE!"
+    },
+    {
+        "id": 228,
+        "nama": "[SPECIALMOMENT] TREASURE ACRYLIC RECORD COLLECT BOOK",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 370000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE ACRYLIC RECORD COLLECT BOOK.png",
+        "deskripsi": "Buku koleksi akrilik eksklusif untuk menyimpan record atau kartu favoritmu."
+    },
+    {
+        "id": 229,
+        "nama": "[SPECIALMOMENT] TREASURE FABRIC PHOTOCARD HOLDER",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 160000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE FABRIC PHOTOCARD HOLDER.png",
+        "deskripsi": "Holder photocard berbahan kain premium dengan desain simple dan stylish."
+    },
+    {
+        "id": 230,
+        "nama": "[SPECIALMOMENT] TREASURE RANDOM SYMBOL PHOTO + ACRYLIC KEYRING SET",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 210000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE RANDOM SYMBOL PHOTO + ACRYLIC KEYRING SET.png",
+        "deskripsi": "Set foto simbol random + gantungan akrilik eksklusif TREASURE. Koleksi unik untuk fans sejati."
+    },
+    {
+        "id": 231,
+        "nama": "[SPECIALMOMENT] TREASURE TRADING PHOTOCARD",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 120000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE TRADING PHOTOCARD.png",
+        "deskripsi": "Trading photocard official TREASURE Special Moment. Item wajib untuk para kolektor!"
+    },
+    {
+        "id": 232,
+        "nama": "[SPECIALMOMENT] TREASURE LIGHT STICK CUSHION SCRUNCHIE",
+        "kategori": "Tour Merch",
+        "tipe": "Special Moment",
+        "harga": 140000,
+        "imgUrl": "/foto/tour_merch/special_moment/[SPECIALMOMENT] TREASURE LIGHT STICK CUSHION SCRUNCHIE.png",
+        "deskripsi": "Scrunchie unik berbentuk light stick cushion. Lucu, nyaman, dan cocok untuk aksesoris rambut."
+    }
+]
